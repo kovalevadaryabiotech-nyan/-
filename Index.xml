@@ -1,7 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<channel></channel>
 <Ads target="" formatVersion="">
-	<<Ad>
+	<Ad>
 		<Id>1</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
