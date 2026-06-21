@@ -1,0 +1,3798 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<channel></channel>
+<Ads target="" formatVersion="">
+	<<Ad>
+		<Id>1</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
+		<Complectation>RXE</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>ice cool white single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>5-speed manual synchromesh</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>steel wheels, hub cap</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid RXE MT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3-cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency. Step inside to find a sophisticated interior with grey melange fabric upholstery and a stylised gear knob with bellow. The interiors offer room for up to five passengers, 4-way adjustable front seats, and a foldable rear seat backrest. Safety is a priority with key features including dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and reverse parking sensors. The practical design makes it ideal for daily adventures.</p>]]></Description>
+		<ClimateControl>none</ClimateControl>
+		<InteriorOptions>
+			<Option>grey melange fabric upholstery</Option>
+			<Option>stylised gear knob with bellow</Option>
+			<Option>black centre fascia</Option>
+			<Option>foldable rear seat backrest</Option>
+			<Option>sunvisor (co‑driver)</Option>
+		</InteriorOptions>
+		<ExteriorOptions>
+			<Option>stylish graphite grille</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+		</ExteriorOptions>
+		<PowerWindows>none</PowerWindows>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>reverse parking sensors</Option>
+			<Option>on-board trip computer</Option>
+			<Option>electric power steering</Option>
+		</DrivingAssistance>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre-tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, hub cap</Wheels>
+	</Ad>
+
+	<Ad>
+		<Id>2</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
+		<Complectation>RXE</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>moonlight silver single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>5-speed manual synchromesh</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>steel wheels, hub cap</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid RXE MT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3-cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency. Step inside to find a sophisticated interior with grey melange fabric upholstery and a stylised gear knob with bellow. The interiors offer room for up to five passengers, 4-way adjustable front seats, and a foldable rear seat backrest. Safety is a priority with key features including dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and reverse parking sensors. The practical design makes it ideal for daily adventures.</p>]]></Description>
+		<ClimateControl>none</ClimateControl>
+		<InteriorOptions>
+			<Option>grey melange fabric upholstery</Option>
+			<Option>stylised gear knob with bellow</Option>
+			<Option>black centre fascia</Option>
+			<Option>foldable rear seat backrest</Option>
+			<Option>sunvisor (co‑driver)</Option>
+		</InteriorOptions>
+		<ExteriorOptions>
+			<Option>stylish graphite grille</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+		</ExteriorOptions>
+		<PowerWindows>none</PowerWindows>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>reverse parking sensors</Option>
+			<Option>on-board trip computer</Option>
+			<Option>electric power steering</Option>
+		</DrivingAssistance>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre-tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, hub cap</Wheels>
+	</Ad>
+
+	<Ad>
+		<Id>3</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
+		<Complectation>RXL(O)</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>ice cool white single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>5-speed manual synchromesh</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>steel wheels, full wheel cover</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid RXL(O) MT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3-cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency. Step inside to find a sophisticated interior with grey melange fabric upholstery, piano black centre fascia and chrome accents on the HVAC controls, air vents, and multimedia surround. The interiors offer room for up to five passengers, 4-way adjustable front seats, optimised cabin storage and boot space expandable up to 620L by folding the rear seats. Enjoy added convenience with front power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, a front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety is a priority with key features including dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, reverse parking sensors, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs — internally adjustable</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>grey melange fabric upholstery</Option>
+			<Option>stylised gear knob with bellow</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>stylised door decals</Option>
+			<Option>front 12V power socket</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>reverse parking sensors</Option>
+			<Option>on-board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre-tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>chrome multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, full wheel cover</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+	<Ad>
+		<Id>4</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
+		<Complectation>RXL(O)</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>fiery red single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>5-speed manual synchromesh</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>steel wheels, full wheel cover</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid RXL(O) MT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3-cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency. Step inside to find a sophisticated interior with grey melange fabric upholstery, piano black centre fascia and chrome accents on the HVAC controls, air vents, and multimedia surround. The interiors offer room for up to five passengers, 4-way adjustable front seats, optimised cabin storage and boot space expandable up to 620L by folding the rear seats. Enjoy added convenience with front power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, a front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety is a priority with key features including dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, reverse parking sensors, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs — internally adjustable</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>grey melange fabric upholstery</Option>
+			<Option>stylised gear knob with bellow</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>stylised door decals</Option>
+			<Option>front 12V power socket</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>reverse parking sensors</Option>
+			<Option>on-board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre-tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>chrome multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, full wheel cover</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+	<Ad>
+		<Id>5</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
+		<Complectation>RXL(O)</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>outback bronze single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>5-speed manual synchromesh</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>steel wheels, full wheel cover</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid RXL(O) MT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3-cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency. Step inside to find a sophisticated interior with grey melange fabric upholstery, piano black centre fascia and chrome accents on the HVAC controls, air vents, and multimedia surround. The interiors offer room for up to five passengers, 4-way adjustable front seats, optimised cabin storage and boot space expandable up to 620L by folding the rear seats. Enjoy added convenience with front power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, a front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety is a priority with key features including dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, reverse parking sensors, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs — internally adjustable</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>grey melange fabric upholstery</Option>
+			<Option>stylised gear knob with bellow</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>stylised door decals</Option>
+			<Option>front 12V power socket</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>reverse parking sensors</Option>
+			<Option>on-board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre-tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>chrome multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, full wheel cover</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+
+	<Ad>
+		<Id>6</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
+		<Complectation>RXL(O)</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>moonlight silver single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>5-speed manual synchromesh</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>steel wheels, full wheel cover</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid RXL(O) MT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3-cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency. Step inside to find a sophisticated interior with grey melange fabric upholstery, piano black centre fascia and chrome accents on the HVAC controls, air vents, and multimedia surround. The interiors offer room for up to five passengers, 4-way adjustable front seats, optimised cabin storage and boot space expandable up to 620L by folding the rear seats. Enjoy added convenience with front power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, a front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety is a priority with key features including dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, reverse parking sensors, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs — internally adjustable</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>grey melange fabric upholstery</Option>
+			<Option>stylised gear knob with bellow</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>stylised door decals</Option>
+			<Option>front 12V power socket</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>reverse parking sensors</Option>
+			<Option>on-board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre-tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>chrome multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, full wheel cover</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+	<Ad>
+		<Id>7</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
+		<Complectation>RXL(O)</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>zanskar blue single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>5-speed manual synchromesh</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>steel wheels, full wheel cover</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid RXL(O) MT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3-cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency. Step inside to find a sophisticated interior with grey melange fabric upholstery, piano black centre fascia and chrome accents on the HVAC controls, air vents, and multimedia surround. The interiors offer room for up to five passengers, 4-way adjustable front seats, optimised cabin storage and boot space expandable up to 620L by folding the rear seats. Enjoy added convenience with front power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, a front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety is a priority with key features including dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, reverse parking sensors, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs — internally adjustable</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>grey melange fabric upholstery</Option>
+			<Option>stylised gear knob with bellow</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>stylised door decals</Option>
+			<Option>front 12V power socket</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>reverse parking sensors</Option>
+			<Option>on-board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre-tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>chrome multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, full wheel cover</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+	<Ad>
+		<Id>8</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
+		<Complectation>RXL(O)</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>ice cool white single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>easy‑R AMT</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>steel wheels, full wheel cover</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid RXL(O) easy‑R AMT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm with easy‑R AMT transmission, it’s tuned for city efficiency and smooth gear shifts. Step inside to find a sophisticated interior with grey melange fabric upholstery, piano black centre fascia and chrome accents on the HVAC controls, air vents, AMT dial surround, and multimedia surround. The interiors offer room for up to five passengers, 4-way adjustable front seats, optimised cabin storage and boot space expandable up to 620 L by folding the rear seats. Enjoy added convenience with front power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, a front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety is a priority with key features including dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, reverse parking sensors, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs — internally adjustable</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>grey melange fabric upholstery</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>stylised door decals</Option>
+			<Option>front 12V power socket</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>chrome AMT dial surround</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>reverse parking sensors</Option>
+			<Option>on-board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>traffic assistance mode (only AMT)</Option>
+			<Option>hill start assist (only AMT)</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre-tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>chrome multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, full wheel cover</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+	<Ad>
+		<Id>9</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
+		<Complectation>RXL(O)</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>fiery red single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>easy‑R AMT</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>steel wheels, full wheel cover</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid RXL(O) easy‑R AMT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm with easy‑R AMT transmission, it’s tuned for city efficiency and smooth gear shifts. Step inside to find a sophisticated interior with grey melange fabric upholstery, piano black centre fascia and chrome accents on the HVAC controls, air vents, AMT dial surround, and multimedia surround. The interiors offer room for up to five passengers, 4-way adjustable front seats, optimised cabin storage and boot space expandable up to 620 L by folding the rear seats. Enjoy added convenience with front power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, a front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety is a priority with key features including dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, reverse parking sensors, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs — internally adjustable</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>grey melange fabric upholstery</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>stylised door decals</Option>
+			<Option>front 12V power socket</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>chrome AMT dial surround</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>reverse parking sensors</Option>
+			<Option>on-board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>traffic assistance mode (only AMT)</Option>
+			<Option>hill start assist (only AMT)</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre-tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>chrome multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, full wheel cover</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+
+	<Ad>
+		<Id>10</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
+		<Complectation>RXL(O)</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>outback bronze single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>easy‑R AMT</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>steel wheels, full wheel cover</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid RXL(O) easy‑R AMT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm with easy‑R AMT transmission, it’s tuned for city efficiency and smooth gear shifts. Step inside to find a sophisticated interior with grey melange fabric upholstery, piano black centre fascia and chrome accents on the HVAC controls, air vents, AMT dial surround, and multimedia surround. The interiors offer room for up to five passengers, 4-way adjustable front seats, optimised cabin storage and boot space expandable up to 620 L by folding the rear seats. Enjoy added convenience with front power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, a front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety is a priority with key features including dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, reverse parking sensors, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs — internally adjustable</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>grey melange fabric upholstery</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>stylised door decals</Option>
+			<Option>front 12V power socket</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>chrome AMT dial surround</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>reverse parking sensors</Option>
+			<Option>on-board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>traffic assistance mode (only AMT)</Option>
+			<Option>hill start assist (only AMT)</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre-tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>chrome multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, full wheel cover</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+	<Ad>
+		<Id>11</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
+		<Complectation>RXL(O)</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>moonlight silver single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>easy‑R AMT</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>steel wheels, full wheel cover</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid RXL(O) easy‑R AMT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm with easy‑R AMT transmission, it’s tuned for city efficiency and smooth gear shifts. Step inside to find a sophisticated interior with grey melange fabric upholstery, piano black centre fascia and chrome accents on the HVAC controls, air vents, AMT dial surround, and multimedia surround. The interiors offer room for up to five passengers, 4-way adjustable front seats, optimised cabin storage and boot space expandable up to 620 L by folding the rear seats. Enjoy added convenience with front power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, a front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety is a priority with key features including dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, reverse parking sensors, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs — internally adjustable</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>grey melange fabric upholstery</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>stylised door decals</Option>
+			<Option>front 12V power socket</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>chrome AMT dial surround</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>reverse parking sensors</Option>
+			<Option>on-board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>traffic assistance mode (only AMT)</Option>
+			<Option>hill start assist (only AMT)</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre-tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>chrome multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, full wheel cover</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+
+	<Ad>
+		<Id>12</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
+		<Complectation>RXL(O)</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>zanskar blue single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>easy‑R AMT</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>steel wheels, full wheel cover</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid RXL(O) easy‑R AMT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm with easy‑R AMT transmission, it’s tuned for city efficiency and smooth gear shifts. Step inside to find a sophisticated interior with grey melange fabric upholstery, piano black centre fascia and chrome accents on the HVAC controls, air vents, AMT dial surround, and multimedia surround. The interiors offer room for up to five passengers, 4-way adjustable front seats, optimised cabin storage and boot space expandable up to 620 L by folding the rear seats. Enjoy added convenience with front power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, a front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety is a priority with key features including dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, reverse parking sensors, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs — internally adjustable</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>grey melange fabric upholstery</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>stylised door decals</Option>
+			<Option>front 12V power socket</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>chrome AMT dial surround</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>reverse parking sensors</Option>
+			<Option>on-board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>traffic assistance mode (only AMT)</Option>
+			<Option>hill start assist (only AMT)</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre-tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>chrome multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, full wheel cover</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+	<Ad>
+		<Id>13</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
+		<Complectation>RXT</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>ice cool white single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>5-speed manual synchromesh</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>steel wheels, full wheel cover</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid RXT MT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency. Step inside to discover a stylish interior with crossway fabric upholstery, piano black centre fascia, chrome embellisher and red stitched gear knob, chrome accents on the HVAC controls, air vents, and multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety and visibility are further improved with stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille with chrome inserts</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+			<Option>B‑pillar applique</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs with turn indicators</Option>
+			<Option>electrically adjustable ORVMs</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>crossway fabric upholstery</Option>
+			<Option>stylised shiny black gear knob with chrome embellisher and red stitching</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>stylised door decals</Option>
+			<Option>front 12V power socket</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>rear parcel shelf</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front and rear</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>on-board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>day‑night IRVM</Option>
+			<Option>reverse parking camera with guidelines</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre-tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>steering mounted audio controls</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>fast USB charger</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>chrome multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+			<Option>tail lamps with LED light guides</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, full wheel cover</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+
+	<Ad>
+		<Id>14</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
+		<Complectation>RXT</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>fiery red single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>5-speed manual synchromesh</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>steel wheels, full wheel cover</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid RXT MT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency. Step inside to discover a stylish interior with crossway fabric upholstery, piano black centre fascia, chrome embellisher and red stitched gear knob, chrome accents on the HVAC controls, air vents, and multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety and visibility are further improved with stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille with chrome inserts</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+			<Option>B‑pillar applique</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs with turn indicators</Option>
+			<Option>electrically adjustable ORVMs</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>crossway fabric upholstery</Option>
+			<Option>stylised shiny black gear knob with chrome embellisher and red stitching</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>stylised door decals</Option>
+			<Option>front 12V power socket</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>rear parcel shelf</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front and rear</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>on-board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>day‑night IRVM</Option>
+			<Option>reverse parking camera with guidelines</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre-tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>steering mounted audio controls</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>fast USB charger</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>chrome multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+			<Option>tail lamps with LED light guides</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, full wheel cover</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+	<Ad>
+		<Id>15</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
+		<Complectation>RXT</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>outback bronze single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>5-speed manual synchromesh</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>steel wheels, full wheel cover</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid RXT MT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency. Step inside to discover a stylish interior with crossway fabric upholstery, piano black centre fascia, chrome embellisher and red stitched gear knob, chrome accents on the HVAC controls, air vents, and multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety and visibility are further improved with stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille with chrome inserts</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+			<Option>B‑pillar applique</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs with turn indicators</Option>
+			<Option>electrically adjustable ORVMs</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>crossway fabric upholstery</Option>
+			<Option>stylised shiny black gear knob with chrome embellisher and red stitching</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>stylised door decals</Option>
+			<Option>front 12V power socket</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>rear parcel shelf</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front and rear</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>on-board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>day‑night IRVM</Option>
+			<Option>reverse parking camera with guidelines</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre-tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>steering mounted audio controls</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>fast USB charger</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>chrome multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+			<Option>tail lamps with LED light guides</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, full wheel cover</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+	<Ad>
+		<Id>16</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
+		<Complectation>RXT</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>moonlight silver single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>5-speed manual synchromesh</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>steel wheels, full wheel cover</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid RXT MT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency. Step inside to discover a stylish interior with crossway fabric upholstery, piano black centre fascia, chrome embellisher and red stitched gear knob, chrome accents on the HVAC controls, air vents, and multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety and visibility are further improved with stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille with chrome inserts</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+			<Option>B‑pillar applique</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs with turn indicators</Option>
+			<Option>electrically adjustable ORVMs</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>crossway fabric upholstery</Option>
+			<Option>stylised shiny black gear knob with chrome embellisher and red stitching</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>stylised door decals</Option>
+			<Option>front 12V power socket</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>rear parcel shelf</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front and rear</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>on-board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>day‑night IRVM</Option>
+			<Option>reverse parking camera with guidelines</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre-tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>steering mounted audio controls</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>fast USB charger</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>chrome multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+			<Option>tail lamps with LED light guides</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, full wheel cover</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+	<Ad>
+		<Id>17</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
+		<Complectation>RXT</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>zanskar blue single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>5-speed manual synchromesh</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>steel wheels, full wheel cover</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid RXT MT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency. Step inside to discover a stylish interior with crossway fabric upholstery, piano black centre fascia, chrome embellisher and red stitched gear knob, chrome accents on the HVAC controls, air vents, and multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety and visibility are further improved with stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille with chrome inserts</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+			<Option>B‑pillar applique</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs with turn indicators</Option>
+			<Option>electrically adjustable ORVMs</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>crossway fabric upholstery</Option>
+			<Option>stylised shiny black gear knob with chrome embellisher and red stitching</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>stylised door decals</Option>
+			<Option>front 12V power socket</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>rear parcel shelf</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front and rear</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>on-board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>day‑night IRVM</Option>
+			<Option>reverse parking camera with guidelines</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre-tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>steering mounted audio controls</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>fast USB charger</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>chrome multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+			<Option>tail lamps with LED light guides</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, full wheel cover</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+
+	<Ad>
+		<Id>18</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
+		<Complectation>RXT</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>ice cool white single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>easy‑R AMT</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>steel wheels, full wheel cover</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid RXT easy‑R AMT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with the convenience of easy‑R AMT transmission. Step inside to discover a stylish interior with crossway fabric upholstery, piano black centre fascia, chrome AMT dial surround, and chrome accents on the HVAC controls, air vents, and multimedia surround. The cabin offers room for up to five passengers, 4‑way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety and visibility are further improved with stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille with chrome inserts</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+			<Option>B‑pillar applique</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs with turn indicators</Option>
+			<Option>electrically adjustable ORVMs</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>crossway fabric upholstery</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>stylised door decals</Option>
+			<Option>front 12V power socket</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>rear parcel shelf</Option>
+			<Option>chrome AMT dial surround</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front and rear</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>on‑board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>hill start assist (only AMT)</Option>
+			<Option>traffic assistance mode (only AMT)</Option>
+			<Option>day‑night IRVM</Option>
+			<Option>reverse parking camera with guidelines</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre‑tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>steering mounted audio controls</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>fast USB charger</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>chrome multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+			<Option>tail lamps with LED light guides</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, full wheel cover</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+
+	<Ad>
+		<Id>19</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
+		<Complectation>RXT</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>fiery red single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>easy Sus AMT</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>steel wheels, full wheel cover</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid RXT easy‑R AMT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with the convenience of easy‑R AMT transmission. Step inside to discover a stylish interior with crossway fabric upholstery, piano black centre fascia, chrome AMT dial surround, and chrome accents on the HVAC controls, air vents, and multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety and visibility are further improved with stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille with chrome inserts</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+			<Option>B‑pillar applique</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs with turn indicators</Option>
+			<Option>electrically adjustable ORVMs</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>crossway fabric upholstery</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>stylised door decals</Option>
+			<Option>front 12V power socket</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>rear parcel shelf</Option>
+			<Option>chrome AMT dial surround</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front and rear</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>on‑board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>hill start assist (only AMT)</Option>
+			<Option>traffic assistance mode (only AMT)</Option>
+			<Option>day‑night IRVM</Option>
+			<Option>reverse parking camera with guidelines</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre‑tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>steering mounted audio controls</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>fast USB charger</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>chrome multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+			<Option>tail lamps with LED light guides</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, full wheel cover</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+	<Ad>
+		<Id>20</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
+		<Complectation>RXT</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>outback bronze single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>easy‑R AMT</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>steel wheels, full wheel cover</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid RXT easy‑R AMT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with the convenience of easy Sus AMT transmission. Step inside to discover a stylish interior with crossway fabric upholstery, piano black centre fascia, chrome AMT dial surround, and chrome accents on the HVAC controls, air vents, and multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety and visibility are further improved with stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille with chrome inserts</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+			<Option>B‑pillar applique</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs with turn indicators</Option>
+			<Option>electrically adjustable ORVMs</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>crossway fabric upholstery</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>stylised door decals</Option>
+			<Option>front 12V power socket</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>rear parcel shelf</Option>
+			<Option>chrome AMT dial surround</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front and rear</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>on‑board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>hill start assist (only AMT)</Option>
+			<Option>traffic assistance mode (only AMT)</Option>
+			<Option>day‑night IRVM</Option>
+			<Option>reverse parking camera with guidelines</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre‑tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>steering mounted audio controls</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>fast USB charger</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>chrome multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+			<Option>tail lamps with LED light guides</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, full wheel cover</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+	<Ad>
+		<Id>21</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
+		<Complectation>RXT</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>moonlight silver single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>easy‑R AMT</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>steel wheels, full wheel cover</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid RXT easy‑R AMT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with the convenience of easy‑R AMT transmission. Step inside to discover a stylish interior with crossway fabric upholstery, piano black centre fascia, chrome AMT dial surround, and chrome accents on the HVAC controls, air vents, and multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety and visibility are further improved with stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille with chrome inserts</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+			<Option>B‑pillar applique</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs with turn indicators</Option>
+			<Option>electrically adjustable ORVMs</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>crossway fabric upholstery</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>stylised door decals</Option>
+			<Option>front 12V power socket</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>rear parcel shelf</Option>
+			<Option>chrome AMT dial surround</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front and rear</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>on‑board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>hill start assist (only AMT)</Option>
+			<Option>traffic assistance mode (only AMT)</Option>
+			<Option>day‑night IRVM</Option>
+			<Option>reverse parking camera with guidelines</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre‑tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>steering mounted audio controls</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>fast USB charger</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>chrome multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+			<Option>tail lamps with LED light guides</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, full wheel cover</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+	<Ad>
+		<Id>22</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
+		<Complectation>RXT</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>zanskar blue single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>easy‑R AMT</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>steel wheels, full wheel cover</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid RXT easy Sus AMT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with the convenience of easy‑R AMT transmission. Step inside to discover a stylish interior with crossway fabric upholstery, piano black centre fascia, chrome AMT dial surround, and chrome accents on the HVAC controls, air vents, and multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety and visibility are further improved with stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille with chrome inserts</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+			<Option>B‑pillar applique</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs with turn indicators</Option>
+			<Option>electrically adjustable ORVMs</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>crossway fabric upholstery</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>stylised door decals</Option>
+			<Option>front 12V power socket</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>rear parcel shelf</Option>
+			<Option>chrome AMT dial surround</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front and rear</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>on‑board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>hill start assist (only AMT)</Option>
+			<Option>traffic assistance mode (only AMT)</Option>
+			<Option>day‑night IRVM</Option>
+			<Option>reverse parking camera with guidelines</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre‑tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>steering mounted audio controls</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>fast USB charger</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>chrome multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+			<Option>tail lamps with LED light guides</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, full wheel cover</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+	<Ad>
+		<Id>23</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
+		<Complectation>CLIMBER</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>moonlight silver single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>5-speed manual synchromesh</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>dual tone flex wheels</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER MT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with rugged styling. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white embellisher and white stitched gear knob, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4‑way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille with chrome inserts</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+			<Option>B‑pillar applique</Option>
+			<Option>arching roof rails with white inserts</Option>
+			<Option>SUV‑styled front &amp; rear skid plates with white inserts</Option>
+			<Option>Climber insignia on front doors — single tone</Option>
+			<Option>Climber 2D insignia on C‑pillar — dual tone</Option>
+			<Option>headlamp protectors with white accents</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs with turn indicators</Option>
+			<Option>electrically adjustable ORVMs</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>metal mustard and white striped embossed fabric upholstery</Option>
+			<Option>stylised shiny black gear knob with white embellisher and white stitched bellow</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>front door panel with white deco</Option>
+			<Option>chrome parking brake button</Option>
+			<Option>chrome inner door handles</Option>
+			<Option>front and rear 12V power sockets</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>rear parcel shelf</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front and rear</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>on‑board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>day‑night IRVM</Option>
+			<Option>reverse parking camera with guidelines</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre‑tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>steering mounted audio controls</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>fast USB charger</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>white multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+			<Option>tail lamps with LED light guides</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, dual tone flex wheels</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+	<Ad>
+		<Id>24</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
+		<Complectation>CLIMBER</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>zanskar blue single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>5-speed manual synchromesh</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>dual tone flex wheels</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER MT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with rugged styling. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white embellisher and white stitched gear knob, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4‑way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille with chrome inserts</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+			<Option>B‑pillar applique</Option>
+			<Option>arching roof rails with white inserts</Option>
+			<Option>SUV‑styled front &amp; rear skid plates with white inserts</Option>
+			<Option>Climber insignia on front doors — single tone</Option>
+			<Option>Climber 2D insignia on C‑pillar — dual tone</Option>
+			<Option>headlamp protectors with white accents</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs with turn indicators</Option>
+			<Option>electrically adjustable ORVMs</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>metal mustard and white striped embossed fabric upholstery</Option>
+			<Option>stylised shiny black gear knob with white embellisher and white stitched bellow</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>front door panel with white deco</Option>
+			<Option>chrome parking brake button</Option>
+			<Option>chrome inner door handles</Option>
+			<Option>front and rear 12V power sockets</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>rear parcel shelf</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front and rear</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>on‑board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>day‑night IRVM</Option>
+			<Option>reverse parking camera with guidelines</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre‑tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>steering mounted audio controls</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>fast USB charger</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>white multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+			<Option>tail lamps with LED light guides</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, dual tone flex wheels</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+
+	<Ad>
+		<Id>25</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
+		<Complectation>CLIMBER</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>ice cool white dual tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>5-speed manual synchromesh</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>dual tone flex wheels</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER MT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with rugged styling. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white embellisher and white stitched gear knob, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV Sus styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille with chrome inserts</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+			<Option>B‑pillar applique</Option>
+			<Option>arching roof rails with white inserts</Option>
+			<Option>SUV‑styled front &amp; rear skid plates with white inserts</Option>
+			<Option>Climber insignia on front doors — single tone</Option>
+			<Option>Climber 2D insignia on C‑pillar — dual tone</Option>
+			<Option>headlamp protectors with white accents</Option>
+			<Option>dual tone body colour options</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs with turn indicators</Option>
+			<Option>electrically adjustable ORVMs</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>metal mustard and white striped embossed fabric upholstery</Option>
+			<Option>stylised shiny black gear knob with white embellisher and white stitched bellow</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>front door panel with white deco</Option>
+			<Option>chrome parking brake button</Option>
+			<Option>chrome inner door handles</Option>
+			<Option>front and rear 12V power sockets</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>rear parcel shelf</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front and rear</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>on‑board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co Sus driver)</Option>
+			<Option>day‑night IRVM</Option>
+			<Option>reverse parking camera with guidelines</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre‑tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>steering mounted audio controls</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>fast USB charger</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>white multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+			<Option>tail lamps with LED light guides</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, dual tone flex wheels</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+
+	<Ad>
+		<Id>26</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
+		<Complectation>CLIMBER</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>metal mustard dual tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>5-speed manual synchromesh</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>dual tone flex wheels</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER MT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with rugged styling. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white embellisher and white stitched gear knob, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille with chrome inserts</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+			<Option>B‑pillar applique</Option>
+			<Option>arching roof rails with white inserts</Option>
+			<Option>SUV‑styled front &amp; rear skid plates with white inserts</Option>
+			<Option>Climber insignia on front doors — single tone</Option>
+			<Option>Climber 2D insignia on C‑pillar — dual tone</Option>
+			<Option>headlamp protectors with white accents</Option>
+			<Option>dual tone body colour options</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs with turn indicators</Option>
+			<Option>electrically adjustable ORVMs</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>metal mustard and white striped embossed fabric upholstery</Option>
+			<Option>stylised shiny black gear knob with white embellisher and white stitched bellow</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>front door panel with white deco</Option>
+			<Option>chrome parking brake button</Option>
+			<Option>chrome inner door handles</Option>
+			<Option>front and rear 12V power sockets</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>rear parcel shelf</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front and rear</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>on‑board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>day‑night IRVM</Option>
+			<Option>reverse parking camera with guidelines</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre‑tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>steering mounted audio controls</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>fast USB charger</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>white multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+			<Option>tail lamps with LED light guides</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, dual tone flex wheels</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+	<Ad>
+		<Id>27</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
+		<Complectation>CLIMBER</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>fiery red dual tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>5-speed manual synchromesh</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>dual tone flex wheels</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER MT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with rugged styling. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white embellisher and white stitched gear knob, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille with chrome inserts</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+			<Option>B‑pillar applique</Option>
+			<Option>arching roof rails with white inserts</Option>
+			<Option>SUV‑styled front &amp; rear skid plates with white inserts</Option>
+			<Option>Climber insignia on front doors — single tone</Option>
+			<Option>Climber 2D insignia on C‑pillar — dual tone</Option>
+			<Option>headlamp protectors with white accents</Option>
+			<Option>dual tone body colour options</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs with turn indicators</Option>
+			<Option>electrically adjustable ORVMs</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>metal mustard and white striped embossed fabric upholstery</Option>
+			<Option>stylised shiny black gear knob with white embellisher and white stitched bellow</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>front door panel with white deco</Option>
+			<Option>chrome parking brake button</Option>
+			<Option>chrome inner door handles</Option>
+			<Option>front and rear 12V power sockets</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>rear parcel shelf</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front and rear</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>on‑board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>day‑night IRVM</Option>
+			<Option>reverse parking camera with guidelines</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre‑tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>steering mounted audio controls</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>fast USB charger</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>white multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+			<Option>tail lamps with LED light guides</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, dual tone flex wheels</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+
+	<Ad>
+		<Id>28</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
+		<Complectation>CLIMBER</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>moonlight silver dual tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>5-speed manual synchromesh</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>dual tone flex wheels</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER MT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with rugged styling. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white embellisher and white stitched gear knob, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille with chrome inserts</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+			<Option>B‑pillar applique</Option>
+			<Option>arching roof rails with white inserts</Option>
+			<Option>SUV‑styled front &amp; rear skid plates with white inserts</Option>
+			<Option>Climber insignia on front doors — single tone</Option>
+			<Option>Climber 2D insignia on C‑pillar — dual tone</Option>
+			<Option>headlamp protectors with white accents</Option>
+			<Option>dual tone body colour options</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs with turn indicators</Option>
+			<Option>electrically adjustable ORVMs</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>metal mustard and white striped embossed fabric upholstery</Option>
+			<Option>stylised shiny black gear knob with white embellisher and white stitched bellow</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>front door panel with white deco</Option>
+			<Option>chrome parking brake button</Option>
+			<Option>chrome inner door handles</Option>
+			<Option>front and rear 12V power sockets</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>rear parcel shelf</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front and rear</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>on‑board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>day‑night IRVM</Option>
+			<Option>reverse parking camera with guidelines</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre‑tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>steering mounted audio controls</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>fast USB charger</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>white multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+			<Option>tail lamps with LED light guides</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, dual tone flex wheels</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+	<Ad>
+		<Id>29</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
+		<Complectation>CLIMBER</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>zanskar blue dual tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>5-speed manual synchromesh</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>dual tone flex wheels</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER MT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with rugged styling. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white embellisher and white stitched gear knob, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille with chrome inserts</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+			<Option>B‑pillar applique</Option>
+			<Option>arching roof rails with white inserts</Option>
+			<Option>SUV‑styled front &amp; rear skid plates with white inserts</Option>
+			<Option>Climber insignia on front doors — single tone</Option>
+			<Option>Climber 2D insignia on C‑pillar — dual tone</Option>
+			<Option>headlamp protectors with white accents</Option>
+			<Option>dual tone body colour options</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs with turn indicators</Option>
+			<Option>electrically adjustable ORVMs</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>metal mustard and white striped embossed fabric upholstery</Option>
+			<Option>stylised shiny black gear knob with white embellisher and white stitched bellow</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>front door panel with white deco</Option>
+			<Option>chrome parking brake button</Option>
+			<Option>chrome inner door handles</Option>
+			<Option>front and rear 12V power sockets</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>rear parcel shelf</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front and rear</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>on‑board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>day‑night IRVM</Option>
+			<Option>reverse parking camera with guidelines</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre‑tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>steering mounted audio controls</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>fast USB charger</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>white multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+			<Option>tail lamps with LED light guides</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, dual tone flex wheels</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+
+	<Ad>
+		<Id>30</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
+		<Complectation>CLIMBER</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>moonlight silver single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>easy‑R AMT</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>dual tone flex wheels</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER easy‑R AMT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with the convenience of easy‑R AMT transmission. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white AMT dial surround, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4‑way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille with chrome inserts</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+			<Option>B‑pillar applique</Option>
+			<Option>arching roof rails with white inserts</Option>
+			<Option>SUV‑styled front &amp; rear skid plates with white inserts</Option>
+			<Option>Climber insignia on front doors — single tone</Option>
+			<Option>Climber 2D insignia on C‑pillar — dual tone</Option>
+			<Option>headlamp protectors with white accents</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs with turn indicators</Option>
+			<Option>electrically adjustable ORVMs</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>metal mustard and white striped embossed fabric upholstery</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>front door panel with white deco</Option>
+			<Option>chrome parking brake button</Option>
+			<Option>chrome inner door handles</Option>
+			<Option>front and rear 12V power sockets</Option>
+			<Option>white AMT dial surround</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>rear parcel shelf</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front and rear</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>on‑board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>hill start assist (only AMT)</Option>
+			<Option>traffic assistance mode (only AMT)</Option>
+			<Option>day‑night IRVM</Option>
+			<Option>reverse parking camera with guidelines</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre‑tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>steering mounted audio controls</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>fast USB charger</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>white multimedia surround</Option>
+		</Multimedia>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+			<Option>tail lamps with LED light guides</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, dual tone flex wheels</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+	<Ad>
+		<Id>31</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
+		<Complectation>CLIMBER</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>zanskar blue single tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>easy Sus AMT</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>dual tone flex wheels</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER easy‑R AMT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with the convenience of easy‑R AMT transmission. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white AMT dial surround, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille with chrome inserts</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+			<Option>B‑pillar applique</Option>
+			<Option>arching roof rails with white inserts</Option>
+			<Option>SUV‑styled front &amp; rear skid plates with white inserts</Option>
+			<Option>Climber insignia on front doors — single tone</Option>
+			<Option>Climber 2D insignia on C‑pillar — dual tone</Option>
+			<Option>headlamp protectors with white accents</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs with turn indicators</Option>
+			<Option>electrically adjustable ORVMs</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>metal mustard and white striped embossed fabric upholstery</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>front door panel with white deco</Option>
+			<Option>chrome parking brake button</Option>
+			<Option>chrome inner door handles</Option>
+			<Option>front and rear 12V power sockets</Option>
+			<Option>white AMT dial surround</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>rear parcel shelf</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front and rear</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>on‑board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>hill start assist (only AMT)</Option>
+			<Option>traffic assistance mode (only AMT)</Option>
+			<Option>day‑night IRVM</Option>
+			<Option>reverse parking camera with guidelines</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre‑tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>steering mounted audio controls</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>fast USB charger</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>white multimedia surround</Option>
+		</Multimedia>
+		<Lights>Halogen headlights</Lights>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+			<Option>tail lamps with LED light guides</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, dual tone flex wheels</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+	<Ad>
+		<Id>32</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
+		<Complectation>CLIMBER</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>ice cool white dual tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>easy‑R AMT</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>dual tone flex wheels</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER easy‑R AMT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off Sus terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with the convenience of easy‑R AMT transmission. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white AMT dial surround, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day Sus night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille with chrome inserts</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+			<Option>B‑pillar applique</Option>
+			<Option>arching roof rails with white inserts</Option>
+			<Option>SUV‑styled front &amp; rear skid plates with white inserts</Option>
+			<Option>Climber insignia on front doors — single tone</Option>
+			<Option>Climber 2D insignia on C‑pillar — dual tone</Option>
+			<Option>headlamp protectors with white accents</Option>
+			<Option>dual tone body colour options</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs with turn indicators</Option>
+			<Option>electrically adjustable ORVMs</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>metal mustard and white striped embossed fabric upholstery</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>front door panel with white deco</Option>
+			<Option>chrome parking brake button</Option>
+			<Option>chrome inner door handles</Option>
+			<Option>front and rear 12V power sockets</Option>
+			<Option>white AMT dial surround</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>rear parcel shelf</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front and rear</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>on‑board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>hill start assist (only AMT)</Option>
+			<Option>traffic assistance mode (only AMT)</Option>
+			<Option>day‑night IRVM</Option>
+			<Option>reverse parking camera with guidelines</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre‑tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>steering mounted audio controls</Option>
+			<Option>USB and aux Sus in ports</Option>
+			<Option>fast USB charger</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>white multimedia surround</Option>
+		</Multimedia>
+		<Lights>Halogen headlights</Lights>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+			<Option>tail lamps with LED light guides</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, dual tone flex wheels</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+
+	<Ad>
+		<Id>33</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
+		<Complectation>CLIMBER</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>fiery red dual tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>easy‑R AMT</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>dual tone flex wheels</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER easy Sus AMT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with the convenience of easy‑R AMT transmission. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white AMT dial surround, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille with chrome inserts</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+			<Option>B‑pillar applique</Option>
+			<Option>arching roof rails with white inserts</Option>
+			<Option>SUV‑styled front &amp; rear skid plates with white inserts</Option>
+			<Option>Climber insignia on front doors — single tone</Option>
+			<Option>Climber 2D insignia on C‑pillar — dual tone</Option>
+			<Option>headlamp protectors with white accents</Option>
+			<Option>dual tone body colour options</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs with turn indicators</Option>
+			<Option>electrically adjustable ORVMs</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>metal mustard and white striped embossed fabric upholstery</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>front door panel with white deco</Option>
+			<Option>chrome parking brake button</Option>
+			<Option>chrome inner door handles</Option>
+			<Option>front and rear 12V power sockets</Option>
+			<Option>white AMT dial surround</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>rear parcel shelf</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front and rear</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>on‑board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>hill start assist (only AMT)</Option>
+			<Option>traffic assistance mode (only AMT)</Option>
+			<Option>day‑night IRVM</Option>
+			<Option>reverse parking camera with guidelines</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre‑tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>steering mounted audio controls</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>fast USB charger</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>white multimedia surround</Option>
+		</Multimedia>
+		<Lights>Halogen headlights</Lights>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+			<Option>tail lamps with LED light guides</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, dual tone flex wheels</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+
+	<Ad>
+		<Id>34</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
+		<Complectation>CLIMBER</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>metal mustard dual tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>easy‑R AMT</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>dual tone flex wheels</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER easy‑R AMT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with the convenience of easy‑R AMT transmission. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white AMT dial surround, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille with chrome inserts</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+			<Option>B‑pillar applique</Option>
+			<Option>arching roof rails with white inserts</Option>
+			<Option>SUV Sus styled front &amp; rear skid plates with white inserts</Option>
+			<Option>Climber insignia on front doors — single tone</Option>
+			<Option>Climber 2D insignia on C‑pillar — dual tone</Option>
+			<Option>headlamp protectors with white accents</Option>
+			<Option>dual tone body colour options</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs with turn indicators</Option>
+			<Option>electrically adjustable ORVMs</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>metal mustard and white striped embossed fabric upholstery</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>front door panel with white deco</Option>
+			<Option>chrome parking brake button</Option>
+			<Option>chrome inner door handles</Option>
+			<Option>front and rear 12V power sockets</Option>
+			<Option>white AMT dial surround</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>rear parcel shelf</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front and rear</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>on‑board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>hill start assist (only AMT)</Option>
+			<Option>traffic assistance mode (only AMT)</Option>
+			<Option>day‑night IRVM</Option>
+			<Option>reverse parking camera with guidelines</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre‑tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>steering mounted audio controls</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>fast USB charger</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>white multimedia surround</Option>
+		</Multimedia>
+		<Lights>Halogen headlights</Lights>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+			<Option>tail lamps with LED light guides</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, dual tone flex wheels</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+	<Ad>
+		<Id>35</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
+		<Complectation>CLIMBER</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>moonlight silver dual tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>easy‑R AMT</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>dual tone flex wheels</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER easy‑R AMT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with the convenience of easy‑R AMT transmission. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white AMT dial surround, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille with chrome inserts</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+			<Option>B‑pillar applique</Option>
+			<Option>arching roof rails with white inserts</Option>
+			<Option>SUV‑styled front &amp; rear skid plates with white inserts</Option>
+			<Option>Climber insignia on front doors — single tone</Option>
+			<Option>Climber 2D insignia on C‑pillar — dual tone</Option>
+			<Option>headlamp protectors with white accents</Option>
+			<Option>dual tone body colour options</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs with turn indicators</Option>
+			<Option>electrically adjustable ORVMs</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>metal mustard and white striped embossed fabric upholstery</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>front door panel with white deco</Option>
+			<Option>chrome parking brake button</Option>
+			<Option>chrome inner door handles</Option>
+			<Option>front and rear 12V power sockets</Option>
+			<Option>white AMT dial surround</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>rear parcel shelf</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front and rear</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>on‑board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>hill start assist (only AMT)</Option>
+			<Option>traffic assistance mode (only AMT)</Option>
+			<Option>day‑night IRVM</Option>
+			<Option>reverse parking camera with guidelines</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre‑tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>steering mounted audio controls</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>fast USB charger</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>white multimedia surround</Option>
+		</Multimedia>
+		<Lights>Halogen headlights</Lights>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+			<Option>tail lamps with LED light guides</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, dual tone flex wheels</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+	<Ad>
+		<Id>36</Id>
+		<Category>Cars</Category>
+		<CarType>New</CarType>
+		<Price></Price>
+		<Make>Renault</Make>
+		<Model>Kwid</Model>
+		<Year>!!!</Year>
+		<Generation>First generation (2015–present)</Generation>
+		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
+		<Complectation>CLIMBER</Complectation>
+		<BodyType>Hatchback</BodyType>
+		<Doors>5</Doors>
+		<Color>zanskar blue dual tone</Color>
+		<FuelType>petrol (E20 compatible)</FuelType>
+		<Transmission>easy‑R AMT</Transmission>
+		<DriveType>Front Wheel Drive</DriveType>
+		<WheelType>dual tone flex wheels</WheelType>
+		<TradeinDiscount>!!!</TradeinDiscount>
+		<CreditDiscount>!!!</CreditDiscount>
+		<MaxDiscount>!!!</MaxDiscount>
+		<Availability>!!!</Availability>
+		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER easy‑R AMT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with the convenience of easy‑R AMT transmission. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white AMT dial surround, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
+		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
+		<ExteriorOptions>
+			<Option>stylish graphite grille with chrome inserts</Option>
+			<Option>body colour bumpers</Option>
+			<Option>integrated roof spoiler</Option>
+			<Option>wheel arch claddings</Option>
+			<Option>B‑pillar applique</Option>
+			<Option>arching roof rails with white inserts</Option>
+			<Option>SUV‑styled front &amp; rear skid plates with white inserts</Option>
+			<Option>Climber insignia on front doors — single tone</Option>
+			<Option>Climber 2D insignia on C‑pillar — dual tone</Option>
+			<Option>headlamp protectors with white accents</Option>
+			<Option>dual tone body colour options</Option>
+		</ExteriorOptions>
+		<Mirrors>
+			<Option>ORVMs with turn indicators</Option>
+			<Option>electrically adjustable ORVMs</Option>
+		</Mirrors>
+		<InteriorOptions>
+			<Option>metal mustard and white striped embossed fabric upholstery</Option>
+			<Option>piano black centre fascia</Option>
+			<Option>chrome inserts on HVAC control panel and air vents</Option>
+			<Option>front door panel with white deco</Option>
+			<Option>chrome parking brake button</Option>
+			<Option>chrome inner door handles</Option>
+			<Option>front and rear 12V power sockets</Option>
+			<Option>white AMT dial surround</Option>
+			<Option>pollen filter</Option>
+			<Option>LED digital instrument cluster</Option>
+			<Option>rear parcel shelf</Option>
+		</InteriorOptions>
+		<Seats>
+			<Option>rear seats — foldable backrest</Option>
+		</Seats>
+		<PowerWindows>front and rear</PowerWindows>
+		<ElectricDrive>
+			<Option>electric power steering</Option>
+		</ElectricDrive>
+		<DrivingAssistance>
+			<Option>lane change indicator</Option>
+			<Option>on‑board trip computer</Option>
+			<Option>intermittent front wiper and auto wiping while washing</Option>
+			<Option>speed sensing door lock</Option>
+			<Option>cabin light with theatre dimming</Option>
+			<Option>rear grab handles</Option>
+			<Option>sunvisor (co‑driver)</Option>
+			<Option>hill start assist (only AMT)</Option>
+			<Option>traffic assistance mode (only AMT)</Option>
+			<Option>day‑night IRVM</Option>
+			<Option>reverse parking camera with guidelines</Option>
+		</DrivingAssistance>
+		<AntitheftSystem>
+			<Option>Central locking with remote keyless entry</Option>
+			<Option>antenna</Option>
+		</AntitheftSystem>
+		<ActiveSafety>
+			<Option>rear seat belt reminder</Option>
+			<Option>front seat belts with load limiter</Option>
+			<Option>seat belt with pre‑tensioner (driver only)</Option>
+			<Option>traction control system</Option>
+			<Option>tyre pressure monitoring system</Option>
+			<Option>front driver airbag</Option>
+			<Option>front passenger airbag</Option>
+			<Option>pedestrian protection</Option>
+			<Option>speed alert warning</Option>
+			<Option>driver and passenger seat belt reminder</Option>
+			<Option>ABS (Anti‑lock Braking System)</Option>
+			<Option>EBD (Electronic Brakeforce Distribution)</Option>
+			<Option>Brake assist</Option>
+			<Option>rear door child lock</Option>
+			<Option>Electronic stability program (ESP)</Option>
+		</ActiveSafety>
+		<Multimedia>
+			<Option>20.32 cm touchscreen mediaNAV</Option>
+			<Option>Android Auto™</Option>
+			<Option>Apple CarPlay™</Option>
+			<Option>steering mounted audio controls</Option>
+			<Option>USB and aux‑in ports</Option>
+			<Option>fast USB charger</Option>
+			<Option>front speakers (x2)</Option>
+			<Option>white multimedia surround</Option>
+		</Multimedia>
+		<Lights>Halogen headlights</Lights>
+		<LightsOptions>
+			<Option>silver streak LED DRLs</Option>
+			<Option>tail lamps with LED light guides</Option>
+		</LightsOptions>
+		<Wheels>14″, tubeless tires 165/70 R14, dual tone flex wheels</Wheels>
+		<Heating>
+			<Option>manual heater</Option>
+		</Heating>
+	</Ad>
+
+</Ads>
