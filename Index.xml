@@ -4,10 +4,10 @@
 		<Id>1</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
 		<Complectation>RXE</Complectation>
@@ -18,10 +18,10 @@
 		<Transmission>5-speed manual synchromesh</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>steel wheels, hub cap</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid RXE MT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3-cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency. Step inside to find a sophisticated interior with grey melange fabric upholstery and a stylised gear knob with bellow. The interiors offer room for up to five passengers, 4-way adjustable front seats, and a foldable rear seat backrest. Safety is a priority with key features including dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and reverse parking sensors. The practical design makes it ideal for daily adventures.</p>]]></Description>
 		<ClimateControl>none</ClimateControl>
 		<InteriorOptions>
@@ -71,10 +71,10 @@
 		<Id>2</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
 		<Complectation>RXE</Complectation>
@@ -85,10 +85,10 @@
 		<Transmission>5-speed manual synchromesh</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>steel wheels, hub cap</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid RXE MT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3-cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency. Step inside to find a sophisticated interior with grey melange fabric upholstery and a stylised gear knob with bellow. The interiors offer room for up to five passengers, 4-way adjustable front seats, and a foldable rear seat backrest. Safety is a priority with key features including dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and reverse parking sensors. The practical design makes it ideal for daily adventures.</p>]]></Description>
 		<ClimateControl>none</ClimateControl>
 		<InteriorOptions>
@@ -138,10 +138,10 @@
 		<Id>3</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
 		<Complectation>RXL(O)</Complectation>
@@ -152,10 +152,10 @@
 		<Transmission>5-speed manual synchromesh</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>steel wheels, full wheel cover</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid RXL(O) MT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3-cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency. Step inside to find a sophisticated interior with grey melange fabric upholstery, piano black centre fascia and chrome accents on the HVAC controls, air vents, and multimedia surround. The interiors offer room for up to five passengers, 4-way adjustable front seats, optimised cabin storage and boot space expandable up to 620L by folding the rear seats. Enjoy added convenience with front power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, a front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety is a priority with key features including dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, reverse parking sensors, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -236,10 +236,10 @@
 		<Id>4</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
 		<Complectation>RXL(O)</Complectation>
@@ -250,10 +250,10 @@
 		<Transmission>5-speed manual synchromesh</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>steel wheels, full wheel cover</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid RXL(O) MT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3-cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency. Step inside to find a sophisticated interior with grey melange fabric upholstery, piano black centre fascia and chrome accents on the HVAC controls, air vents, and multimedia surround. The interiors offer room for up to five passengers, 4-way adjustable front seats, optimised cabin storage and boot space expandable up to 620L by folding the rear seats. Enjoy added convenience with front power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, a front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety is a priority with key features including dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, reverse parking sensors, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -334,10 +334,10 @@
 		<Id>5</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
 		<Complectation>RXL(O)</Complectation>
@@ -348,10 +348,10 @@
 		<Transmission>5-speed manual synchromesh</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>steel wheels, full wheel cover</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid RXL(O) MT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3-cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency. Step inside to find a sophisticated interior with grey melange fabric upholstery, piano black centre fascia and chrome accents on the HVAC controls, air vents, and multimedia surround. The interiors offer room for up to five passengers, 4-way adjustable front seats, optimised cabin storage and boot space expandable up to 620L by folding the rear seats. Enjoy added convenience with front power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, a front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety is a priority with key features including dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, reverse parking sensors, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -433,10 +433,10 @@
 		<Id>6</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
 		<Complectation>RXL(O)</Complectation>
@@ -447,10 +447,10 @@
 		<Transmission>5-speed manual synchromesh</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>steel wheels, full wheel cover</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid RXL(O) MT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3-cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency. Step inside to find a sophisticated interior with grey melange fabric upholstery, piano black centre fascia and chrome accents on the HVAC controls, air vents, and multimedia surround. The interiors offer room for up to five passengers, 4-way adjustable front seats, optimised cabin storage and boot space expandable up to 620L by folding the rear seats. Enjoy added convenience with front power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, a front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety is a priority with key features including dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, reverse parking sensors, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -531,10 +531,10 @@
 		<Id>7</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
 		<Complectation>RXL(O)</Complectation>
@@ -545,10 +545,10 @@
 		<Transmission>5-speed manual synchromesh</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>steel wheels, full wheel cover</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid RXL(O) MT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3-cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency. Step inside to find a sophisticated interior with grey melange fabric upholstery, piano black centre fascia and chrome accents on the HVAC controls, air vents, and multimedia surround. The interiors offer room for up to five passengers, 4-way adjustable front seats, optimised cabin storage and boot space expandable up to 620L by folding the rear seats. Enjoy added convenience with front power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, a front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety is a priority with key features including dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, reverse parking sensors, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -629,10 +629,10 @@
 		<Id>8</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
 		<Complectation>RXL(O)</Complectation>
@@ -643,10 +643,10 @@
 		<Transmission>easy‑R AMT</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>steel wheels, full wheel cover</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid RXL(O) easy‑R AMT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm with easy‑R AMT transmission, it’s tuned for city efficiency and smooth gear shifts. Step inside to find a sophisticated interior with grey melange fabric upholstery, piano black centre fascia and chrome accents on the HVAC controls, air vents, AMT dial surround, and multimedia surround. The interiors offer room for up to five passengers, 4-way adjustable front seats, optimised cabin storage and boot space expandable up to 620 L by folding the rear seats. Enjoy added convenience with front power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, a front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety is a priority with key features including dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, reverse parking sensors, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -729,10 +729,10 @@
 		<Id>9</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
 		<Complectation>RXL(O)</Complectation>
@@ -743,10 +743,10 @@
 		<Transmission>easy‑R AMT</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>steel wheels, full wheel cover</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid RXL(O) easy‑R AMT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm with easy‑R AMT transmission, it’s tuned for city efficiency and smooth gear shifts. Step inside to find a sophisticated interior with grey melange fabric upholstery, piano black centre fascia and chrome accents on the HVAC controls, air vents, AMT dial surround, and multimedia surround. The interiors offer room for up to five passengers, 4-way adjustable front seats, optimised cabin storage and boot space expandable up to 620 L by folding the rear seats. Enjoy added convenience with front power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, a front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety is a priority with key features including dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, reverse parking sensors, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -830,10 +830,10 @@
 		<Id>10</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
 		<Complectation>RXL(O)</Complectation>
@@ -844,10 +844,10 @@
 		<Transmission>easy‑R AMT</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>steel wheels, full wheel cover</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid RXL(O) easy‑R AMT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm with easy‑R AMT transmission, it’s tuned for city efficiency and smooth gear shifts. Step inside to find a sophisticated interior with grey melange fabric upholstery, piano black centre fascia and chrome accents on the HVAC controls, air vents, AMT dial surround, and multimedia surround. The interiors offer room for up to five passengers, 4-way adjustable front seats, optimised cabin storage and boot space expandable up to 620 L by folding the rear seats. Enjoy added convenience with front power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, a front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety is a priority with key features including dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, reverse parking sensors, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -930,10 +930,10 @@
 		<Id>11</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
 		<Complectation>RXL(O)</Complectation>
@@ -944,10 +944,10 @@
 		<Transmission>easy‑R AMT</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>steel wheels, full wheel cover</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid RXL(O) easy‑R AMT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm with easy‑R AMT transmission, it’s tuned for city efficiency and smooth gear shifts. Step inside to find a sophisticated interior with grey melange fabric upholstery, piano black centre fascia and chrome accents on the HVAC controls, air vents, AMT dial surround, and multimedia surround. The interiors offer room for up to five passengers, 4-way adjustable front seats, optimised cabin storage and boot space expandable up to 620 L by folding the rear seats. Enjoy added convenience with front power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, a front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety is a priority with key features including dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, reverse parking sensors, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -1031,10 +1031,10 @@
 		<Id>12</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
 		<Complectation>RXL(O)</Complectation>
@@ -1045,10 +1045,10 @@
 		<Transmission>easy‑R AMT</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>steel wheels, full wheel cover</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid RXL(O) easy‑R AMT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm with easy‑R AMT transmission, it’s tuned for city efficiency and smooth gear shifts. Step inside to find a sophisticated interior with grey melange fabric upholstery, piano black centre fascia and chrome accents on the HVAC controls, air vents, AMT dial surround, and multimedia surround. The interiors offer room for up to five passengers, 4-way adjustable front seats, optimised cabin storage and boot space expandable up to 620 L by folding the rear seats. Enjoy added convenience with front power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, a front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety is a priority with key features including dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, reverse parking sensors, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -1131,10 +1131,10 @@
 		<Id>13</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
 		<Complectation>RXT</Complectation>
@@ -1145,10 +1145,10 @@
 		<Transmission>5-speed manual synchromesh</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>steel wheels, full wheel cover</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid RXT MT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency. Step inside to discover a stylish interior with crossway fabric upholstery, piano black centre fascia, chrome embellisher and red stitched gear knob, chrome accents on the HVAC controls, air vents, and multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety and visibility are further improved with stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -1237,10 +1237,10 @@
 		<Id>14</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
 		<Complectation>RXT</Complectation>
@@ -1251,10 +1251,10 @@
 		<Transmission>5-speed manual synchromesh</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>steel wheels, full wheel cover</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid RXT MT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency. Step inside to discover a stylish interior with crossway fabric upholstery, piano black centre fascia, chrome embellisher and red stitched gear knob, chrome accents on the HVAC controls, air vents, and multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety and visibility are further improved with stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -1342,10 +1342,10 @@
 		<Id>15</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
 		<Complectation>RXT</Complectation>
@@ -1356,10 +1356,10 @@
 		<Transmission>5-speed manual synchromesh</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>steel wheels, full wheel cover</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid RXT MT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency. Step inside to discover a stylish interior with crossway fabric upholstery, piano black centre fascia, chrome embellisher and red stitched gear knob, chrome accents on the HVAC controls, air vents, and multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety and visibility are further improved with stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -1447,10 +1447,10 @@
 		<Id>16</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
 		<Complectation>RXT</Complectation>
@@ -1461,10 +1461,10 @@
 		<Transmission>5-speed manual synchromesh</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>steel wheels, full wheel cover</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid RXT MT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency. Step inside to discover a stylish interior with crossway fabric upholstery, piano black centre fascia, chrome embellisher and red stitched gear knob, chrome accents on the HVAC controls, air vents, and multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety and visibility are further improved with stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -1552,10 +1552,10 @@
 		<Id>17</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
 		<Complectation>RXT</Complectation>
@@ -1566,10 +1566,10 @@
 		<Transmission>5-speed manual synchromesh</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>steel wheels, full wheel cover</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid RXT MT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency. Step inside to discover a stylish interior with crossway fabric upholstery, piano black centre fascia, chrome embellisher and red stitched gear knob, chrome accents on the HVAC controls, air vents, and multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety and visibility are further improved with stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -1658,10 +1658,10 @@
 		<Id>18</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
 		<Complectation>RXT</Complectation>
@@ -1672,10 +1672,10 @@
 		<Transmission>easy‑R AMT</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>steel wheels, full wheel cover</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid RXT easy‑R AMT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with the convenience of easy‑R AMT transmission. Step inside to discover a stylish interior with crossway fabric upholstery, piano black centre fascia, chrome AMT dial surround, and chrome accents on the HVAC controls, air vents, and multimedia surround. The cabin offers room for up to five passengers, 4‑way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety and visibility are further improved with stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -1766,10 +1766,10 @@
 		<Id>19</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
 		<Complectation>RXT</Complectation>
@@ -1780,10 +1780,10 @@
 		<Transmission>easy Sus AMT</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>steel wheels, full wheel cover</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid RXT easy‑R AMT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with the convenience of easy‑R AMT transmission. Step inside to discover a stylish interior with crossway fabric upholstery, piano black centre fascia, chrome AMT dial surround, and chrome accents on the HVAC controls, air vents, and multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety and visibility are further improved with stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -1873,10 +1873,10 @@
 		<Id>20</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
 		<Complectation>RXT</Complectation>
@@ -1887,10 +1887,10 @@
 		<Transmission>easy‑R AMT</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>steel wheels, full wheel cover</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid RXT easy‑R AMT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with the convenience of easy Sus AMT transmission. Step inside to discover a stylish interior with crossway fabric upholstery, piano black centre fascia, chrome AMT dial surround, and chrome accents on the HVAC controls, air vents, and multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety and visibility are further improved with stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -1980,10 +1980,10 @@
 		<Id>21</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
 		<Complectation>RXT</Complectation>
@@ -1994,10 +1994,10 @@
 		<Transmission>easy‑R AMT</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>steel wheels, full wheel cover</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid RXT easy‑R AMT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with the convenience of easy‑R AMT transmission. Step inside to discover a stylish interior with crossway fabric upholstery, piano black centre fascia, chrome AMT dial surround, and chrome accents on the HVAC controls, air vents, and multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety and visibility are further improved with stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -2087,10 +2087,10 @@
 		<Id>22</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
 		<Complectation>RXT</Complectation>
@@ -2101,10 +2101,10 @@
 		<Transmission>easy‑R AMT</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>steel wheels, full wheel cover</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid RXT easy Sus AMT. This compact city car effortlessly manoeuvres through busy urban lanes thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with the convenience of easy‑R AMT transmission. Step inside to discover a stylish interior with crossway fabric upholstery, piano black centre fascia, chrome AMT dial surround, and chrome accents on the HVAC controls, air vents, and multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front 12V power socket, USB and aux‑in ports, and a pollen filter for fresher cabin air. Safety and visibility are further improved with stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -2194,10 +2194,10 @@
 		<Id>23</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
 		<Complectation>CLIMBER</Complectation>
@@ -2208,10 +2208,10 @@
 		<Transmission>5-speed manual synchromesh</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>dual tone flex wheels</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER MT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with rugged styling. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white embellisher and white stitched gear knob, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4‑way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -2306,10 +2306,10 @@
 		<Id>24</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
 		<Complectation>CLIMBER</Complectation>
@@ -2320,10 +2320,10 @@
 		<Transmission>5-speed manual synchromesh</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>dual tone flex wheels</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER MT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with rugged styling. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white embellisher and white stitched gear knob, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4‑way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -2419,10 +2419,10 @@
 		<Id>25</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
 		<Complectation>CLIMBER</Complectation>
@@ -2433,10 +2433,10 @@
 		<Transmission>5-speed manual synchromesh</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>dual tone flex wheels</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER MT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with rugged styling. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white embellisher and white stitched gear knob, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV Sus styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -2533,10 +2533,10 @@
 		<Id>26</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
 		<Complectation>CLIMBER</Complectation>
@@ -2547,10 +2547,10 @@
 		<Transmission>5-speed manual synchromesh</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>dual tone flex wheels</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER MT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with rugged styling. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white embellisher and white stitched gear knob, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -2646,10 +2646,10 @@
 		<Id>27</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
 		<Complectation>CLIMBER</Complectation>
@@ -2660,10 +2660,10 @@
 		<Transmission>5-speed manual synchromesh</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>dual tone flex wheels</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER MT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with rugged styling. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white embellisher and white stitched gear knob, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -2760,10 +2760,10 @@
 		<Id>28</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
 		<Complectation>CLIMBER</Complectation>
@@ -2774,10 +2774,10 @@
 		<Transmission>5-speed manual synchromesh</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>dual tone flex wheels</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER MT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with rugged styling. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white embellisher and white stitched gear knob, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -2873,10 +2873,10 @@
 		<Id>29</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: MT (69 PS)</Modification>
 		<Complectation>CLIMBER</Complectation>
@@ -2887,10 +2887,10 @@
 		<Transmission>5-speed manual synchromesh</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>dual tone flex wheels</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER MT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with rugged styling. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white embellisher and white stitched gear knob, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -2987,10 +2987,10 @@
 		<Id>30</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
 		<Complectation>CLIMBER</Complectation>
@@ -3001,10 +3001,10 @@
 		<Transmission>easy‑R AMT</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>dual tone flex wheels</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER easy‑R AMT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with the convenience of easy‑R AMT transmission. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white AMT dial surround, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4‑way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -3101,10 +3101,10 @@
 		<Id>31</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
 		<Complectation>CLIMBER</Complectation>
@@ -3115,10 +3115,10 @@
 		<Transmission>easy Sus AMT</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>dual tone flex wheels</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER easy‑R AMT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with the convenience of easy‑R AMT transmission. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white AMT dial surround, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -3216,10 +3216,10 @@
 		<Id>32</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
 		<Complectation>CLIMBER</Complectation>
@@ -3230,10 +3230,10 @@
 		<Transmission>easy‑R AMT</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>dual tone flex wheels</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER easy‑R AMT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off Sus terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with the convenience of easy‑R AMT transmission. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white AMT dial surround, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day Sus night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -3333,10 +3333,10 @@
 		<Id>33</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
 		<Complectation>CLIMBER</Complectation>
@@ -3347,10 +3347,10 @@
 		<Transmission>easy‑R AMT</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>dual tone flex wheels</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER easy Sus AMT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with the convenience of easy‑R AMT transmission. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white AMT dial surround, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -3450,10 +3450,10 @@
 		<Id>34</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
 		<Complectation>CLIMBER</Complectation>
@@ -3464,10 +3464,10 @@
 		<Transmission>easy‑R AMT</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>dual tone flex wheels</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER easy‑R AMT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with the convenience of easy‑R AMT transmission. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white AMT dial surround, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -3566,10 +3566,10 @@
 		<Id>35</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
 		<Complectation>CLIMBER</Complectation>
@@ -3580,10 +3580,10 @@
 		<Transmission>easy‑R AMT</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>dual tone flex wheels</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER easy‑R AMT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with the convenience of easy‑R AMT transmission. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white AMT dial surround, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
@@ -3682,10 +3682,10 @@
 		<Id>36</Id>
 		<Category>Cars</Category>
 		<CarType>New</CarType>
-		<Price></Price>
+		<Price>10000</Price>
 		<Make>Renault</Make>
 		<Model>Kwid</Model>
-		<Year>!!!</Year>
+		<Year>2026</Year>
 		<Generation>First generation (2015–present)</Generation>
 		<Modification>1.0 SCe energy: easy‑R AMT (69 PS)</Modification>
 		<Complectation>CLIMBER</Complectation>
@@ -3696,10 +3696,10 @@
 		<Transmission>easy‑R AMT</Transmission>
 		<DriveType>Front Wheel Drive</DriveType>
 		<WheelType>dual tone flex wheels</WheelType>
-		<TradeinDiscount>!!!</TradeinDiscount>
-		<CreditDiscount>!!!</CreditDiscount>
-		<MaxDiscount>!!!</MaxDiscount>
-		<Availability>!!!</Availability>
+		<TradeinDiscount>500</TradeinDiscount>
+		<CreditDiscount>500</CreditDiscount>
+		<MaxDiscount>1000</MaxDiscount>
+		<Availability>in_stock</Availability>
 		<Description><![CDATA[<p>Live for more with the Renault Kwid CLIMBER easy‑R AMT. This compact city SUV-styled car effortlessly manoeuvres through busy urban lanes and light off‑road terrain thanks to its agile build and high ground clearance (184 mm). Powered by a 999 cc 3‑cylinder engine delivering 69 PS @ 5500 rpm, it’s tuned for city efficiency with the convenience of easy‑R AMT transmission. Step inside to discover a unique interior with metal mustard and white striped embossed fabric upholstery, piano black centre fascia, white AMT dial surround, and white accents on the multimedia surround. The cabin offers room for up to five passengers, 4-way adjustable front seats, optimised storage and boot space expandable up to 620 L by folding the rear seats. Enjoy enhanced convenience with front and rear power windows, a 20.32 cm touchscreen mediaNAV with Android Auto™ and Apple CarPlay™, steering‑mounted audio controls, a fast USB charger, front and rear 12V power sockets, USB and aux‑in ports, and a pollen filter for fresher cabin air. Stand out with SUV‑inspired styling: stylish graphite grille with chrome inserts, ORVMs with turn indicators, B‑pillar applique, arching roof rails with white inserts, SUV‑styled front and rear skid plates, Climber insignia on front doors, 2D insignia on C‑pillar, headlamp protectors with white accents, and dual tone flex wheels. Safety and visibility are further improved with LED tail lamps with light guides, a reverse parking camera with guidelines, and a day‑night IRVM. Key safety features include dual airbags, ABS, EBD, ESP, traction control, tyre pressure monitoring, hill start assist, traffic assistance mode, and a lane change indicator.</p>]]></Description>
 		<ClimateControl>manual air conditioning with heater (4‑speed / 5‑mode)</ClimateControl>
 		<ExteriorOptions>
